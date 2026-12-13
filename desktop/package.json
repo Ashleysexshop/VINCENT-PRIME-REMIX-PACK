@@ -1,0 +1,4 @@
+{"name":"vincent-prime-dj","version":"1.0.0","description":"Vincent Prime DJ","main":"main.js","author":"Vincent Prime DJ","license":"UNLICENSED",
+ "scripts":{"dist":"electron-builder --win --publish never"},
+ "devDependencies":{"electron":"^31.0.0","electron-builder":"^24.13.3"},
+ "build":{"appId":"com.vincentprime.dj","productName":"Vincent Prime DJ","files":["main.js","app/**"],"win":{"target":"nsis","icon":"app/icon-512.png"},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true},"artifactName":"VincentPrime-Setup.${ext}"}}

@@ -1,0 +1,15 @@
+# Cabeceras de seguridad (Netlify y Cloudflare Pages las leen igual)
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.youtube.com https://w.soundcloud.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://api.github.com https://ntfy.sh https://*.netlify.app https://*.cloudfunctions.net; frame-src 'self' https://www.youtube.com https://w.soundcloud.com https://www.mixcloud.com https://open.spotify.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), geolocation=(), microphone=(self), autoplay=(self)
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+/index.html
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.youtube.com https://w.soundcloud.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://api.github.com https://ntfy.sh https://*.netlify.app https://*.cloudfunctions.net; frame-src 'self' https://www.youtube.com https://w.soundcloud.com https://www.mixcloud.com https://open.spotify.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me
+/tools/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+/sw.js
+  Cache-Control: no-cache
