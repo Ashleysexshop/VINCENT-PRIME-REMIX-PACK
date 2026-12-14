@@ -7,6 +7,13 @@ service cloud.firestore {
     match /site/{d}   { allow read: if true; allow write: if isAdmin(); }      // catálogo público
     match /secret/{d} { allow read, write: if isAdmin(); }                     // enlaces privados de descarga
 
+    // contador de visitas: cualquiera puede leerlo y sumar +1 (nunca otro valor)
+    match /stats/{d} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['visits']) && request.resource.data.visits == 1;
+      allow update: if isAdmin() || (request.resource.data.keys().hasOnly(['visits']) && request.resource.data.visits == resource.data.visits + 1);
+    }
+
     match /users/{uid} {
       allow read: if isAdmin() || me(uid);
       allow create: if me(uid)
